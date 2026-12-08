@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/07 09:46",
+  "lastUpdated": "2026/12/08 14:41",
   "students": [
     {
       "id": "367",
@@ -458,15 +458,7 @@
           "date": "2026-12-03",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=131"
-        }
-      ]
-    },
-    {
-      "id": "134",
-      "name": "張O惠",
-      "className": "二年一班",
-      "seatNumber": 0,
-      "honors": [
+        },
         {
           "title": "",
           "achievement": "榮獲校內閱讀小達人",
@@ -495,6 +487,21 @@
           "date": "2026-11-30",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=124"
+        }
+      ]
+    },
+    {
+      "id": "134",
+      "name": "張O惠",
+      "className": "二年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-01",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
         }
       ]
     },
