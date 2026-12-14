@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/13 16:24",
+  "lastUpdated": "2026/12/14 16:55",
   "students": [
     {
       "id": "367",
@@ -439,6 +439,13 @@
         },
         {
           "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-01",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
+        },
+        {
+          "title": "",
           "achievement": "115學年度第一學期暑假作業優秀名單",
           "date": "2026-09-22",
           "category": "一般",
@@ -465,6 +472,28 @@
           "date": "2026-12-01",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
+        }
+      ]
+    },
+    {
+      "id": "128",
+      "name": "許O洋",
+      "className": "二年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-01",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
+        },
+        {
+          "title": "",
+          "achievement": "115學年度第一學期暑假作業優秀名單",
+          "date": "2026-09-22",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=76"
         }
       ]
     },
@@ -502,28 +531,6 @@
           "date": "2026-12-01",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
-        }
-      ]
-    },
-    {
-      "id": "128",
-      "name": "許O洋",
-      "className": "二年一班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "榮獲校內閱讀小達人",
-          "date": "2026-12-01",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=127"
-        },
-        {
-          "title": "",
-          "achievement": "115學年度第一學期暑假作業優秀名單",
-          "date": "2026-09-22",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=76"
         }
       ]
     },
