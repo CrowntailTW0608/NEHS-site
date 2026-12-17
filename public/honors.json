@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026/12/16 17:08",
+  "lastUpdated": "2026/12/17 09:19",
   "students": [
+    {
+      "id": "316",
+      "name": "陳O臻",
+      "className": "一年三班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心注音符號比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        }
+      ]
+    },
+    {
+      "id": "378",
+      "name": "陳O晰",
+      "className": "一年三班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心注音符號比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        }
+      ]
+    },
     {
       "id": "367",
       "name": "羅O鈞",
@@ -28,6 +58,51 @@
           "date": "2026-11-03",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=94"
+        }
+      ]
+    },
+    {
+      "id": "341",
+      "name": "吳O緹",
+      "className": "一年四班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心注音符號比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        }
+      ]
+    },
+    {
+      "id": "365",
+      "name": "鄭O岑",
+      "className": "一年四班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心注音符號比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        }
+      ]
+    },
+    {
+      "id": "382",
+      "name": "張O妍",
+      "className": "一年四班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心注音符號比賽優勝獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
         }
       ]
     },
@@ -313,11 +388,48 @@
       "seatNumber": 0,
       "honors": [
         {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=136"
+        },
+        {
           "title": "115學年度國小部校內語文競賽【國語硬筆書法二年級】",
           "achievement": "115學年度國小部校內語文競賽國語硬筆書法二年級特優",
           "date": "2026-12-03",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=131"
+        }
+      ]
+    },
+    {
+      "id": "141",
+      "name": "李O菲",
+      "className": "二年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=136"
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "name": "張O甄",
+      "className": "二年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=136"
         }
       ]
     },
@@ -463,6 +575,43 @@
       ]
     },
     {
+      "id": "193",
+      "name": "周O瑀",
+      "className": "二年三班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心比賽造詞造句比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        },
+        {
+          "title": "榮獲校內閱讀小達人",
+          "achievement": "榮獲校內閱讀小菁英",
+          "date": "2026-11-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=102"
+        }
+      ]
+    },
+    {
+      "id": "191",
+      "name": "劉O嫻",
+      "className": "二年三班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心比賽造詞造句比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        }
+      ]
+    },
+    {
       "id": "185",
       "name": "陳O鈞",
       "className": "二年三班",
@@ -496,21 +645,6 @@
           "date": "2026-11-13",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
-        }
-      ]
-    },
-    {
-      "id": "193",
-      "name": "周O瑀",
-      "className": "二年三班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "榮獲校內閱讀小達人",
-          "achievement": "榮獲校內閱讀小菁英",
-          "date": "2026-11-16",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=102"
         }
       ]
     },
@@ -747,6 +881,21 @@
           "date": "2026-11-13",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
+      "id": "243",
+      "name": "蔡O珊",
+      "className": "二年五班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心比賽造詞造句比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
         }
       ]
     },
@@ -1077,26 +1226,18 @@
       ]
     },
     {
-      "id": "294",
-      "name": "方O睿",
-      "className": "五年一班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "115年度Cool English字彙王比賽榮獲字彙王",
-          "date": "2026-12-09",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=135"
-        }
-      ]
-    },
-    {
       "id": "88",
       "name": "陳O璇",
       "className": "五年一班",
       "seatNumber": 0,
       "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心比賽閱讀心得比賽入選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        },
         {
           "title": "115學年度國小部校內語文競賽【國語硬筆書法五年級】",
           "achievement": "115學年度國小部校內語文競賽國語硬筆書法五年級特優",
@@ -1117,6 +1258,21 @@
           "date": "2026-11-13",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
+      "id": "294",
+      "name": "方O睿",
+      "className": "五年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年度Cool English字彙王比賽榮獲字彙王",
+          "date": "2026-12-09",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=135"
         }
       ]
     },
@@ -1256,6 +1412,42 @@
       ]
     },
     {
+      "id": "278",
+      "name": "李O叡",
+      "className": "五年二班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "115學年度國語文教育中心比賽",
+          "achievement": "115學年度國語文教育中心比賽閱讀心得比賽優選獎",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=137"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語字音字形】",
+          "achievement": "115學年度國小部校內語文競賽國語字音字形特優",
+          "date": "2026-12-03",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=129"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語演說】",
+          "achievement": "國語演說特優",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=120"
+        },
+        {
+          "title": "115學年度國小部英語說故事比賽",
+          "achievement": "115學年度國小部英語說故事比賽第三名",
+          "date": "2026-10-19",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=88"
+        }
+      ]
+    },
+    {
       "id": "69",
       "name": "邱O祐",
       "className": "五年二班",
@@ -1332,35 +1524,6 @@
           "date": "2026-12-03",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=128"
-        }
-      ]
-    },
-    {
-      "id": "278",
-      "name": "李O叡",
-      "className": "五年二班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "115學年度國小部校內語文競賽【國語字音字形】",
-          "achievement": "115學年度國小部校內語文競賽國語字音字形特優",
-          "date": "2026-12-03",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=129"
-        },
-        {
-          "title": "115學年度國小部校內語文競賽【國語演說】",
-          "achievement": "國語演說特優",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=120"
-        },
-        {
-          "title": "115學年度國小部英語說故事比賽",
-          "achievement": "115學年度國小部英語說故事比賽第三名",
-          "date": "2026-10-19",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=88"
         }
       ]
     },
