@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/18 07:26",
+  "lastUpdated": "2026/12/19 07:26",
   "students": [
     {
       "id": "316",
@@ -1219,6 +1219,28 @@
       ]
     },
     {
+      "id": "98",
+      "name": "詹O叡",
+      "className": "五年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
+        },
+        {
+          "title": "115學年度國小部英語說故事比賽",
+          "achievement": "115學年度國小部英語說故事比賽第一名",
+          "date": "2026-10-19",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=88"
+        }
+      ]
+    },
+    {
       "id": "88",
       "name": "陳O璇",
       "className": "五年一班",
@@ -1390,17 +1412,38 @@
       ]
     },
     {
-      "id": "98",
-      "name": "詹O叡",
-      "className": "五年一班",
+      "id": "81",
+      "name": "孫O玲",
+      "className": "五年二班",
       "seatNumber": 0,
       "honors": [
         {
-          "title": "115學年度國小部英語說故事比賽",
-          "achievement": "115學年度國小部英語說故事比賽第一名",
-          "date": "2026-10-19",
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
           "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=88"
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【臺灣台語朗讀】",
+          "achievement": "臺灣台語朗讀特優",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=121"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語朗讀】",
+          "achievement": "國語朗讀特優",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=119"
+        },
+        {
+          "title": "115學年度環境知識競賽臺中市初賽競賽通過淘汰賽並晉級驟死賽",
+          "achievement": "115學年度環境知識競賽臺中市初賽競賽通過淘汰賽並晉級驟死賽勇於接受挑戰，參賽精神值得嘉許",
+          "date": "2026-10-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=86"
         }
       ]
     },
@@ -1521,35 +1564,6 @@
       ]
     },
     {
-      "id": "81",
-      "name": "孫O玲",
-      "className": "五年二班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "115學年度國小部校內語文競賽【臺灣台語朗讀】",
-          "achievement": "臺灣台語朗讀特優",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=121"
-        },
-        {
-          "title": "115學年度國小部校內語文競賽【國語朗讀】",
-          "achievement": "國語朗讀特優",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=119"
-        },
-        {
-          "title": "115學年度環境知識競賽臺中市初賽競賽通過淘汰賽並晉級驟死賽",
-          "achievement": "115學年度環境知識競賽臺中市初賽競賽通過淘汰賽並晉級驟死賽勇於接受挑戰，參賽精神值得嘉許",
-          "date": "2026-10-16",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=86"
-        }
-      ]
-    },
-    {
       "id": "20",
       "name": "賴O呈",
       "className": "五年二班",
@@ -1613,6 +1627,121 @@
           "date": "2026-11-13",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "name": "黃O植",
+      "className": "四年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語朗讀】",
+          "achievement": "國語朗讀優等",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=119"
+        },
+        {
+          "title": "",
+          "achievement": "115年度第48屆中正盃全國溜冰錦標賽菁英組國小中年級女子組200公尺雙人計時賽第一名",
+          "date": "2026-11-24",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=110"
+        },
+        {
+          "title": "2026臺中市體育嘉年華暨議長盃滑輪溜冰錦標賽競速",
+          "achievement": "500+D公尺爭先賽 菁英組 國小中年級女子組第六名",
+          "date": "2026-10-20",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=89"
+        },
+        {
+          "title": "2026臺中市體育嘉年華暨議長盃滑輪溜冰錦標賽競速",
+          "achievement": "3000公尺計分賽 菁英組 國小中年級女子組第七名",
+          "date": "2026-10-20",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=89"
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "name": "鍾O誼",
+      "className": "四年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語硬筆書法四年級】",
+          "achievement": "115學年度國小部校內語文競賽國語硬筆書法四年級優等",
+          "date": "2026-12-03",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=133"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【國語演說】",
+          "achievement": "國語演說特優",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=120"
+        }
+      ]
+    },
+    {
+      "id": "253",
+      "name": "周O晨",
+      "className": "四年一班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
+        },
+        {
+          "title": "",
+          "achievement": "115學年度臺中市音樂比賽榮獲箏獨奏國小B組甲等",
+          "date": "2026-11-26",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=115"
+        },
+        {
+          "title": "115全國中區游泳錦標賽",
+          "achievement": "115全國中區(2)游泳錦標賽女子組10及以下歲級4x50公尺混合式接力第四名",
+          "date": "2026-10-29",
+          "category": "2",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=90"
+        },
+        {
+          "title": "",
+          "achievement": "115學年度臺中市議長盃游泳錦標賽榮獲國小中年級女子組季軍",
+          "date": "2026-10-07",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=82"
+        },
+        {
+          "title": "",
+          "achievement": "115學年度臺中市議長盃游泳錦標賽榮獲國小中年級女子組4x50公尺混合式接力第二名",
+          "date": "2026-10-07",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=81"
         }
       ]
     },
@@ -1717,28 +1846,6 @@
       ]
     },
     {
-      "id": "65",
-      "name": "鍾O誼",
-      "className": "四年一班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "115學年度國小部校內語文競賽【國語硬筆書法四年級】",
-          "achievement": "115學年度國小部校內語文競賽國語硬筆書法四年級優等",
-          "date": "2026-12-03",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=133"
-        },
-        {
-          "title": "115學年度國小部校內語文競賽【國語演說】",
-          "achievement": "國語演說特優",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=120"
-        }
-      ]
-    },
-    {
       "id": "116",
       "name": "張O怡",
       "className": "四年一班",
@@ -1750,42 +1857,6 @@
           "date": "2026-12-03",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=128"
-        }
-      ]
-    },
-    {
-      "id": "46",
-      "name": "黃O植",
-      "className": "四年一班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "115學年度國小部校內語文競賽【國語朗讀】",
-          "achievement": "國語朗讀優等",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=119"
-        },
-        {
-          "title": "",
-          "achievement": "115年度第48屆中正盃全國溜冰錦標賽菁英組國小中年級女子組200公尺雙人計時賽第一名",
-          "date": "2026-11-24",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=110"
-        },
-        {
-          "title": "2026臺中市體育嘉年華暨議長盃滑輪溜冰錦標賽競速",
-          "achievement": "500+D公尺爭先賽 菁英組 國小中年級女子組第六名",
-          "date": "2026-10-20",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=89"
-        },
-        {
-          "title": "2026臺中市體育嘉年華暨議長盃滑輪溜冰錦標賽競速",
-          "achievement": "3000公尺計分賽 菁英組 國小中年級女子組第七名",
-          "date": "2026-10-20",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=89"
         }
       ]
     },
@@ -1823,42 +1894,6 @@
           "date": "2026-11-26",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=115"
-        }
-      ]
-    },
-    {
-      "id": "253",
-      "name": "周O晨",
-      "className": "四年一班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "115學年度臺中市音樂比賽榮獲箏獨奏國小B組甲等",
-          "date": "2026-11-26",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=115"
-        },
-        {
-          "title": "115全國中區游泳錦標賽",
-          "achievement": "115全國中區(2)游泳錦標賽女子組10及以下歲級4x50公尺混合式接力第四名",
-          "date": "2026-10-29",
-          "category": "2",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=90"
-        },
-        {
-          "title": "",
-          "achievement": "115學年度臺中市議長盃游泳錦標賽榮獲國小中年級女子組季軍",
-          "date": "2026-10-07",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=82"
-        },
-        {
-          "title": "",
-          "achievement": "115學年度臺中市議長盃游泳錦標賽榮獲國小中年級女子組4x50公尺混合式接力第二名",
-          "date": "2026-10-07",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=81"
         }
       ]
     },
@@ -1941,6 +1976,21 @@
           "date": "2026-10-19",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=87"
+        }
+      ]
+    },
+    {
+      "id": "119",
+      "name": "蕭O晞",
+      "className": "四年二班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
+          "date": "2026-12-18",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=138"
         }
       ]
     },
