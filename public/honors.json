@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/24 08:01",
+  "lastUpdated": "2026/12/25 07:58",
   "students": [
     {
       "id": "316",
@@ -167,6 +167,28 @@
       ]
     },
     {
+      "id": "17",
+      "name": "賴O宇",
+      "className": "三年三班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "2025卓越盃數學全國競賽2年級組銅質獎",
+          "date": "2026-12-24",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=141"
+        },
+        {
+          "title": "",
+          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
+          "date": "2026-11-13",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
       "id": "105",
       "name": "魏O妍",
       "className": "三年三班",
@@ -193,21 +215,6 @@
           "date": "2026-11-24",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=113"
-        }
-      ]
-    },
-    {
-      "id": "17",
-      "name": "賴O宇",
-      "className": "三年三班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
-          "date": "2026-11-13",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
         }
       ]
     },
@@ -1226,6 +1233,13 @@
       "honors": [
         {
           "title": "",
+          "achievement": "115學年度臺中市國小英語說故事比賽丙組佳作",
+          "date": "2026-12-24",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=142"
+        },
+        {
+          "title": "",
           "achievement": "115年臺中市國小英語讀者劇場比賽榮獲丙組佳作",
           "date": "2026-12-18",
           "category": "一般",
@@ -1785,13 +1799,6 @@
           "date": "2026-10-29",
           "category": "2",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=90"
-        },
-        {
-          "title": "",
-          "achievement": "115學年度臺中市議長盃游泳錦標賽榮獲國小中年級女子組季軍",
-          "date": "2026-10-07",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=82"
         }
       ]
     },
