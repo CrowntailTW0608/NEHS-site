@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/30 09:14",
+  "lastUpdated": "2026/12/31 08:55",
   "students": [
     {
       "id": "316",
@@ -708,6 +708,35 @@
       ]
     },
     {
+      "id": "149",
+      "name": "紀O展",
+      "className": "二年二班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "榮獲校內閱讀小達人",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=136"
+        },
+        {
+          "title": "榮獲校內閱讀小達人",
+          "achievement": "榮獲校內閱讀小菁英",
+          "date": "2026-12-16",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=136"
+        },
+        {
+          "title": "",
+          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
+          "date": "2026-11-13",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
       "id": "151",
       "name": "張O勛",
       "className": "二年二班",
@@ -851,21 +880,6 @@
           "date": "2026-11-02",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=91"
-        }
-      ]
-    },
-    {
-      "id": "149",
-      "name": "紀O展",
-      "className": "二年二班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
-          "date": "2026-11-13",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
         }
       ]
     },
