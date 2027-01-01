@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/31 08:55",
+  "lastUpdated": "2027/01/01 09:16",
   "students": [
     {
       "id": "316",
@@ -1440,6 +1440,49 @@
       ]
     },
     {
+      "id": "69",
+      "name": "邱O祐",
+      "className": "五年二班",
+      "seatNumber": 0,
+      "honors": [
+        {
+          "title": "",
+          "achievement": "NEST全國小學學科能力競賽榮獲五年級優等獎",
+          "date": "2026-12-31",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=143"
+        },
+        {
+          "title": "",
+          "achievement": "115年度Cool English字彙王比賽榮獲字彙王",
+          "date": "2026-12-09",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=135"
+        },
+        {
+          "title": "115學年度國小部校內語文競賽【臺灣台語朗讀】",
+          "achievement": "臺灣台語朗讀特優",
+          "date": "2026-11-30",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=121"
+        },
+        {
+          "title": "",
+          "achievement": "臺中市推動中小學數位學習精進方案加分吧暑假閱讀小奇兵知識挑戰賽榮獲優勝",
+          "date": "2026-11-23",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=109"
+        },
+        {
+          "title": "",
+          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
+          "date": "2026-11-13",
+          "category": "一般",
+          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
+        }
+      ]
+    },
+    {
       "id": "81",
       "name": "孫O玲",
       "className": "五年二班",
@@ -1508,42 +1551,6 @@
           "date": "2026-10-19",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=88"
-        }
-      ]
-    },
-    {
-      "id": "69",
-      "name": "邱O祐",
-      "className": "五年二班",
-      "seatNumber": 0,
-      "honors": [
-        {
-          "title": "",
-          "achievement": "115年度Cool English字彙王比賽榮獲字彙王",
-          "date": "2026-12-09",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=135"
-        },
-        {
-          "title": "115學年度國小部校內語文競賽【臺灣台語朗讀】",
-          "achievement": "臺灣台語朗讀特優",
-          "date": "2026-11-30",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=121"
-        },
-        {
-          "title": "",
-          "achievement": "臺中市推動中小學數位學習精進方案加分吧暑假閱讀小奇兵知識挑戰賽榮獲優勝",
-          "date": "2026-11-23",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=109"
-        },
-        {
-          "title": "",
-          "achievement": "115-1國小部第一次定期評量各班成績優異前三名",
-          "date": "2026-11-13",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=101"
         }
       ]
     },
@@ -2205,13 +2212,6 @@
           "date": "2026-11-24",
           "category": "一般",
           "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=114"
-        },
-        {
-          "title": "",
-          "achievement": "新光三越兒童創意繪畫比賽中年組特優獎",
-          "date": "2026-10-12",
-          "category": "一般",
-          "url": "https://school.tc.edu.tw/open-honor/060323b/view?id=83"
         }
       ]
     },
